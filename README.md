@@ -1,0 +1,2 @@
+# Automation_Playwright_tests_learning
+Learning Automation tests in Playwright
